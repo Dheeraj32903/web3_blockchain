@@ -1,0 +1,19 @@
+{
+  "name": "exp3_merkle-tree",
+  "version": "1.0.0",
+  "description": "Merkle Tree Web Application using SHA-256",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "blockchain",
+    "merkle-tree",
+    "sha256"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
